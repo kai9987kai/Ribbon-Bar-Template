@@ -21,7 +21,7 @@ On a small screen, use **Jump to document** to skip the expanded ribbon. Use the
 | Home | Format text and headings, change fonts and colours, align paragraphs, create lists, undo and redo edits. |
 | Insert | Add tables, links, local images, shapes, dividers, dates, callouts and starter sections. |
 | View | Switch between light, dark and system themes, choose an accent colour, adjust zoom from 70% to 140% and enter focus mode. |
-| Review | Check word count and estimated reading time, save a draft, export HTML or reset the document. |
+| Review | Check word count and estimated reading time, export HTML or reset the document. |
 
 ## Writing tools
 
@@ -51,7 +51,7 @@ Use **Command** in place of **Ctrl** on macOS for the palette, document search a
 
 ## Saving and recovering work
 
-**Save Draft** updates a single working copy. **Save version** keeps a separate snapshot you can return to. The editor autosaves about 700 ms after typing stops and keeps up to eight snapshots. Replacing text or restoring a version first captures the current document. To reverse a bulk replacement, open **Versions** and select the snapshot from just before the change.
+**Save Draft** in the top bar updates a single working copy. **Save version** keeps a separate snapshot you can return to. The editor autosaves about 700 ms after typing stops and keeps up to eight snapshots. Replacing text or restoring a version first captures the current document. To reverse a bulk replacement, open **Versions** and select the snapshot from just before the change.
 
 Drafts, versions and preferences use browser storage. They do not sync across devices. Opening a local file from a different path or browser profile can give you a separate storage area. Clearing site data can remove your work.
 
